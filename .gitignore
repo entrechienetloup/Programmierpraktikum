@@ -1,0 +1,16 @@
+# .gitignore
+# compiled class files
+*.class
+# object files
+*.o
+# log files
+*.log
+# archive files
+*.tar
+*.gz
+*.tgz
+# editor backups
+*~
+# pdf files
+*.pdf
+\#*\#

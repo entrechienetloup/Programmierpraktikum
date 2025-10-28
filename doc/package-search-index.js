@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"Alle Packages","u":"allpackages-index.html"},{"l":"app.exercise.adt"},{"l":"app.exercise.algebra"},{"l":"app.exercise.testing"},{"l":"Uebung01"}];updateSearchResults();
